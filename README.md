@@ -32,6 +32,7 @@ A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Di
 | Bhupesh Varshney      | https://bhupesh.gitbook.io/notes/                                                         | https://twitter.com/bhupeshimself       |
 | Bill Seitz            | http://webseitz.fluxent.com/wiki/                                                         |                                         |
 | Binny V A             | https://notes.binnyva.com/                                                                | https://twitter.com/binnyva             |
+| Bisha                 | https://bisha.neocities.org/      |
 | Brendan Schlagel      | http://brendanschlagel.com/canon/                                                         | https://twitter.com/schlagetown         |
 | Bruno Henriques       | https://bphenriques.github.io/knowledge-base/                                             |                                         |
 | Bryan Jenks           | https://publish.obsidian.md/bryan-jenks/INDEX                                             | https://twitter.com/tallguyjenks        |
@@ -193,7 +194,6 @@ A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Di
 |                       | https://lateral.wiki/                                                                     |                                         |
 |                       | https://sphygm.us/                                                                        |                                         |
 |                       | https://webring.xxiivv.com/                                                               |                                         |
-|                       | https://bisha.neocities.org/    
 # Additional resources:
 
 - Curated [list](https://www.notion.so/Artificial-Brain-Networked-notebook-a131b468fc6f43218fb8105430304709) of Tools for Thought by [@Steve_Yang331](https://twitter.com/Steve_Yang331)
