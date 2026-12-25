@@ -131,6 +131,7 @@ A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Di
 | Paul Copplestone      | https://paul.copplest.one/knowledge/                                                      | https://twitter.com/kiwicopple          |
 | Paul Scanlon          | https://paulie.dev/posts/                                                                 | https://twitter.com/PaulieScanlon       |
 | Pepe García           | https://braindump.pepegar.com/                                                            |                                         |
+| Perrin Yong           | https://perrinyong.com/en/                                                                | https://x.com/PerrinYong                |
 | Phil Jones            | http://thoughtstorms.info/view/HelloWorld                                                 |                                         |
 | Piero Scaruffi        | https://www.scaruffi.com/index.html                                                       | http://twitter.com/pscaruffi            |
 | Piotr Gaczkowski      | https://garden.doomhammer.info                                                            | https://twitter.com/DoomHammerNG        |
